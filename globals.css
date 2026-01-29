@@ -1,0 +1,5 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+a { color: inherit; }
+input, button, select, textarea { font: inherit; padding: 10px; border-radius: 10px; border: 1px solid #d0d0d0; }
+button { cursor: pointer; }
